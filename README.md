@@ -95,6 +95,12 @@ Generative AI may be used to support technical research, concept exploration, MA
 
 All AI-assisted outputs will be reviewed and validated by the project team.
 
+
+## Project Developper
+- JHONS JANNER SAMUEL .S
+- Ezra
+- Muhamad Al Fatih
+
 ## 🏆 Competition
 
 Developed for the **MathWorks Global Student Challenge 2026**.
