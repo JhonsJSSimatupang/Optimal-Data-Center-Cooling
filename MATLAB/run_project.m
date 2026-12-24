@@ -5,10 +5,11 @@ function results = run_project(mode)
 %   the MPC on the nominal day, and returns one table of metrics. It does not
 %   overwrite the stored results.
 %
-%   RESULTS = RUN_PROJECT("full") repeats every result in docs/results: the
-%   controller comparison, the performance envelope, the sensitivity analysis
-%   and the fault detection study. It takes a few hours. For a guided tour, run
-%   coolingDemo.
+%   RESULTS = RUN_PROJECT("full") repeats the controller comparison, the
+%   performance envelope, the sensitivity analysis, the fault detection study
+%   and their figures. It takes a few hours. Controller tuning and model
+%   identification have their own scripts (tuneBaseline, tunePI,
+%   identifyCoolingModel). For a guided tour, run coolingDemo.
 %
 %   The Simulink models are already in Simulink/. To build them again, run
 %   buildPlantModel, buildBaselineModel, buildPIModel and buildMPCModel.
@@ -27,6 +28,7 @@ if mode == "full"
     sensitivityAnalysis();
     plotTemperatures();
     faultStudy();
+    plotOverview();
     return
 end
 

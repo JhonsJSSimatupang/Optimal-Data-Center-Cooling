@@ -12,6 +12,9 @@ temperatures that are one minute old. The pump runs at command 1 in all of them.
 
 ![PI model](../Images/pi_model.png)
 
+Labels in square brackets are Goto and From tags: two labels with the same name
+are one connection. They keep feedback wires from crossing the diagram.
+
 A PI controller acts on whichever is closer to its setpoint: coolant supply or
 server temperature. Update period 60 s. Its output from 0 to 3 is split:
 
